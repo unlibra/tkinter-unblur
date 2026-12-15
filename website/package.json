@@ -9,8 +9,8 @@
     "preview": "vitepress preview docs"
   },
   "devDependencies": {
-    "@fontsource-variable/geist-mono": "5.3.0",
-    "@fontsource-variable/noto-sans": "5.3.0",
+    "@fontsource-variable/geist-mono": "5.3.1",
+    "@fontsource-variable/noto-sans": "5.3.1",
     "vitepress": "2.0.0-alpha.21",
     "vitepress-plugin-llms": "^1.15.0"
   }
